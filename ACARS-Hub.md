@@ -8,4 +8,4 @@ ACARS are text messages sent from the planes, or to the planes, flying through t
 
 # How do I get started?
 
-See [here](Getting-Started-Hardware-and-Software-Prerequisites)
+See [here](wiki/Getting-Started-Hardware-and-Software-Prerequisites)
